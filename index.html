@@ -122,6 +122,10 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
 .certs a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:.25em;transition:color .2s,text-decoration-color .2s}
 .certs a::after{content:" \2197";color:var(--muted);font-size:.85em}
 .certs a:hover{color:var(--accent);text-decoration-color:var(--accent)}
+.focus .feat{border-color:color-mix(in srgb,var(--accent) 45%,var(--line));box-shadow:0 0 30px -14px color-mix(in srgb,var(--accent) 50%,transparent)}
+.feat .tag{display:inline-block;font:500 .75rem "IBM Plex Mono",ui-monospace,monospace;color:var(--accent);border:1px solid var(--accent);border-radius:2rem;padding:.1rem .65rem;margin-bottom:.75rem}
+.feat p+p{margin-top:.75rem}
+@media (max-width:760px){.focus .span2{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -157,7 +161,7 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
     </article>
     <article class="bc span3">
       <h3>Tech stack</h3>
-      <div class="stack"><span>Google Earth Engine</span><span>Random Forest</span><span>Python</span><span>Google Colab</span><span>Deep Learning</span><span>Data Pipelines</span><span>Blender</span><span>Web Development</span></div>
+      <div class="stack"><span>Google Earth Engine</span><span>Random Forest</span><span>Python</span><span>Computer Vision</span><span>YOLOv8</span><span>Google Colab</span><span>Deep Learning</span><span>Data Pipelines</span><span>Blender</span><span>Web Development</span></div>
     </article>
   </div>
   
@@ -167,7 +171,7 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
 <section id="experience">
   <h2>Experience</h2>
   <div class="job">
-    <h3>Fiber R&D Data Management Intern, PT RAPP (APRIL)</h3>
+    <h3>Data Management Intern, PT RAPP (APRIL)</h3>
     <p class="meta">R&amp;D Fiber division · Pelalawan, Riau · September 2025 – January 2026</p>
     <p>Contributed to data management work during a four-month internship. Developed a machine learning project as part of the division’s research and development activities, supported the team’s visual content with video editing and 3D animation, and collaborated with colleagues on shared tasks and projects.</p>
   </div>
@@ -200,12 +204,13 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
 <section id="focus">
   <h2>What I work on</h2>
   <div class="focus">
+    <div class="span2 feat"><span class="tag">Core strength</span><h3>Computer vision</h3><p>I take computer vision from raw images to a working app: collecting and labelling a custom dataset in Roboflow, training YOLOv8 for 50 epochs, and shipping it as a Streamlit tool anyone can use. I have also built CNN image classifiers for malaria cell detection and applied Random Forest to remote sensing data in Google Earth Engine.</p><p><a href="#projects">See the projects</a></p></div>
     <div><h3>Machine learning</h3><p>Random Forest and predictive models for classification and spatial-temporal analysis.</p></div>
-    <div><h3>Deep learning and vision</h3><p>CNN image classification and YOLOv8 object detection.</p></div>
+    <div><h3>Deep learning</h3><p>CNN image classification and model training toward the best accuracy.</p></div>
     <div><h3>Data and spatial analysis</h3><p>Google Earth Engine, data warehouse, Tableau and survey-based GIS.</p></div>
     <div><h3>3D animation</h3><p>Blender modelling, rigging, animation and rendering.</p></div>
     <div><h3>Game development</h3><p>2D and 3D games, including enemy AI in Unity.</p></div>
-    <div><h3>Web, mobile and UI/UX</h3><p>CodeIgniter websites, Android apps and interface design in Figma.</p></div>
+    <div class="span2"><h3>Web, mobile and UI/UX</h3><p>CodeIgniter websites, Android apps and interface design in Figma.</p></div>
   </div>
 </section>
 
@@ -213,7 +218,7 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
   <h2>Skills</h2>
   <div class="filters" role="group" aria-label="Filter skills"><button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ml" aria-pressed="false">Data and ML</button><button type="button" data-f="3d" aria-pressed="false">3D</button><button type="button" data-f="web" aria-pressed="false">Web</button><button type="button" data-f="tools" aria-pressed="false">Tools</button></div>
   <ul class="tags">
-    <li data-c="ml">Machine Learning</li><li data-c="ml">Deep Learning</li><li data-c="ml">Random Forest</li><li data-c="ml">Data Management</li><li data-c="ml">Data Pipelines</li><li data-c="ml">Data Visualization</li><li data-c="ml tools">Google Earth Engine</li><li data-c="tools">Google Colab</li><li data-c="web">Web Development</li><li data-c="3d">3D Modelling</li><li data-c="3d">3D Animation</li><li data-c="3d tools">Blender</li><li data-c="tools">VS Code</li><li data-c="tools">Microsoft 365</li>
+    <li data-c="ml">Machine Learning</li><li data-c="ml">Deep Learning</li><li data-c="ml">Computer Vision</li><li data-c="ml">Random Forest</li><li data-c="ml">Data Management</li><li data-c="ml">Data Pipelines</li><li data-c="ml">Data Visualization</li><li data-c="ml tools">Google Earth Engine</li><li data-c="tools">Google Colab</li><li data-c="web">Web Development</li><li data-c="3d">3D Modelling</li><li data-c="3d">3D Animation</li><li data-c="3d tools">Blender</li><li data-c="tools">VS Code</li><li data-c="tools">Microsoft 365</li>
   </ul>
 </section>
 
@@ -288,7 +293,7 @@ mark{background:color-mix(in srgb,var(--accent) 16%,transparent);color:var(--ink
     })},{rootMargin:'-40% 0px -55% 0px'});
     document.querySelectorAll('section[id]').forEach(function(sec){io.observe(sec)});
   }
-  var words=['Data Engineering','Machine Learning','AI solutions','3D visualization'],i=0,r=document.getElementById('role');
+  var words=['Data Engineering','Machine Learning','Computer Vision','AI solutions','3D visualization'],i=0,r=document.getElementById('role');
   if(!calm)setInterval(function(){
     r.classList.add('out');
     setTimeout(function(){i=(i+1)%words.length;r.textContent=words[i];r.classList.remove('out')},260);
